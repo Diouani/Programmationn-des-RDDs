@@ -1,0 +1,14 @@
+Apache Spark is a unified analytics engine for large-scale data processing
+Spark provides high-level APIs in Java Scala Python and R
+Apache Spark supports SQL streaming machine learning and graph processing
+Spark runs on Hadoop Apache Mesos Kubernetes standalone or in the cloud
+Spark can access diverse data sources including HDFS Alluxio Apache Cassandra Apache HBase Amazon S3
+Apache Spark is fast because it uses in-memory computing and advanced query optimization
+Spark SQL is a component on top of Spark Core that introduces a new data abstraction called DataFrames
+Spark Streaming enables processing of live streams of data in real-time
+MLlib is Spark scalable machine learning library consisting of common learning algorithms
+GraphX is Spark API for graphs and graph-parallel computation with a rich collection of graph algorithms
+Structured Streaming is a scalable and fault-tolerant stream processing engine built on the Spark SQL engine
+Spark provides built-in support for connecting to several types of storage systems
+The Spark ecosystem includes various components for different use cases and workloads
+Real-time analytics big data processing machine learning and graph processing are key strengths of Spark
